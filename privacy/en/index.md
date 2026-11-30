@@ -1,6 +1,6 @@
 # LiTodo Privacy Policy
 
-**Effective date: November 25, 2026**
+**Effective date: December 1, 2026**
 
 [한국어](../) · English
 
@@ -56,6 +56,11 @@ When you open the app screen, the App downloads one public file — identical fo
 * **Sent**: nothing. The request contains no account, device identifier or tasks.
 * **Purpose**: telling you to update if your version is no longer supported.
 * **Retention**: the App stores only the minimum version value on your device. GitHub may process network information (such as IP addresses) while handling the request.
+
+In addition, only when you tap [App Version] in Settings, the App asks the store it was distributed through (Google Play on Android, the App Store on iPhone and Mac, the Microsoft Store on Windows) for the latest version of the App.
+* **Sent**: only which app this is (the app identifier). The request contains no account, device identifier or tasks.
+* **Purpose**: telling you when a new version is available and taking you to the store page.
+* **Retention**: the App does not store the result. The store operator (Google, Apple or Microsoft) may process network information (such as IP addresses) while handling the request.
 
 ### 5) Website visits
 The LiTodo websites (`hoonest.net`, `litodo.hoonest.net`) have no sign-up, forms, analytics or ads. Hosting providers (GitHub, Cloudflare) may process visitors' network information (such as IP addresses and browser information) to deliver the pages.
